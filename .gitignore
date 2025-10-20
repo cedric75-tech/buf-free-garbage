@@ -1,0 +1,12 @@
+.env
+*.env
+*.env.local
+.vscode/
+.idea/
+logs/
+__pycache__/
+.venv/
+.venvs/
+vendor/
+node_modules/
+_snapshot/
